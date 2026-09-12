@@ -1,4 +1,5 @@
-//LINERAR SEARCH 
+//mean median of the elements in an array
+
 #include<iostream>
 using namespace std;
 int main(){
